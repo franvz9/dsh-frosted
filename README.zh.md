@@ -9,6 +9,14 @@
 
 > 本主题是 [**Cupertino**（作者 Alexis C）](https://github.com/svnaxis/obsidian-cupertino) 的派生作品（MIT），样式表约 93% 来自上游；毛玻璃层、正文卡片布局和插件是新增部分。见[致谢](#致谢)。
 
+## 截图
+
+| 深色 | 浅色 |
+| --- | --- |
+| ![DSH_Frosted 深色主题，侧栏毛玻璃](docs/screenshot-dark.png) | ![DSH_Frosted 浅色主题，侧栏毛玻璃](docs/screenshot-light.png) |
+
+侧栏和功能区是半透明玻璃，正文是独立的圆角卡片。
+
 ## 效果
 
 - **透明窗口**：左侧栏和功能区通过 macOS 原生 vibrancy 透出桌面，不是贴图

@@ -10,6 +10,14 @@
 > This is a fork of [**Cupertino** by Alexis C](https://github.com/svnaxis/obsidian-cupertino) (MIT). About 93 % of the stylesheet is upstream. The frosted-glass layer, the content-card layout and the plugin are the additions. See [Credits](#credits).
 
 
+## Screenshots
+
+| Dark | Light |
+| --- | --- |
+| ![DSH_Frosted dark theme with frosted sidebar](docs/screenshot-dark.png) | ![DSH_Frosted light theme with frosted sidebar](docs/screenshot-light.png) |
+
+The sidebar and ribbon are translucent glass; the note area is a separate rounded card.
+
 ## What it looks like
 
 - **Translucent window**: the left sidebar and ribbon show the desktop through native macOS vibrancy instead of a picture of it
