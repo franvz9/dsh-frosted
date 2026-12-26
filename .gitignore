@@ -1,0 +1,5 @@
+plugin/data.json
+plugin/secrets.json
+plugin/assets/
+dist/
+.DS_Store

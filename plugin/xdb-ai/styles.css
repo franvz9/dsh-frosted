@@ -1,0 +1,162 @@
+/* dsh-frosted —— 设置界面 + 侧栏顶部品牌横幅
+   玻璃视觉由主题 DSH_Frosted 绘制，本文件只管插件自己的 UI。 */
+
+.dsh-frosted-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 0;
+}
+
+.dsh-frosted-hint,
+.dsh-frosted-theme {
+  margin: 0;
+  font-size: var(--font-ui-smaller);
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.dsh-frosted-theme {
+  color: var(--text-normal);
+}
+
+.dsh-frosted-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  font-size: var(--font-ui-small);
+}
+
+.dsh-frosted-label {
+  min-width: 84px;
+  color: var(--text-normal);
+}
+
+.dsh-frosted-input {
+  flex: 1 1 220px;
+  min-width: 140px;
+  font-size: var(--font-ui-smaller);
+}
+
+.dsh-frosted-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* ---- 侧栏顶部横幅 ------------------------------------------------------- */
+
+/* 横幅内容整体居中，并随侧栏宽度自动跟随：用 justify-content: center 而不是
+   固定左内边距，拖宽拖窄时头像与标题始终保持在这块玻璃的正中。
+
+   注意「这块玻璃」= 功能区条（ribbon）+ 本列：功能区条虽然不在 .mod-left-split 里，
+   但主题让它和本列连成一整块，视觉上属于同一栏。所以右内边距多让出一个条宽，
+   justify-content: center 因此把内容左移半个条宽，正好落在整块左栏的正中。
+   条宽由插件量出来后写在 --frosted-sidebar-shift 上（功能区被隐藏时为 0）。 */
+.frosted-sidebar-brand {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 44px;
+  padding: 0 calc(12px + var(--frosted-sidebar-shift, 0px)) 0 12px;
+  overflow: hidden;
+  color: var(--text-normal);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.frosted-sidebar-brand-avatar {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: rgb(255 255 255 / 0.92);
+  background-size: cover;
+  background-position: 50% 32%;
+  background-repeat: no-repeat;
+  box-shadow:
+    0 0 0 1px rgb(20 22 30 / 0.08),
+    0 1px 2px rgb(0 0 0 / 0.06);
+}
+
+.frosted-sidebar-brand-name {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* ---- 头像设置控件 ------------------------------------------------------ */
+
+.dsh-frosted-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 6px 0;
+}
+
+.dsh-frosted-avatar-preview {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--background-modifier-border);
+  background-size: cover;
+  background-position: 50% 32%;
+  background-repeat: no-repeat;
+  box-shadow:
+    0 0 0 1px rgb(20 22 30 / 0.08),
+    0 1px 3px rgb(0 0 0 / 0.1);
+}
+
+.dsh-frosted-avatar-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.dsh-frosted-avatar-title {
+  font-size: var(--font-ui-small);
+  color: var(--text-normal);
+}
+
+.dsh-frosted-avatar-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.dsh-frosted-avatar-status {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  min-height: 1em;
+}
+
+.dsh-frosted-button {
+  padding: 4px 12px;
+  border-radius: var(--radius-s, 6px);
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--interactive-normal);
+  color: var(--text-normal);
+  font-size: var(--font-ui-smaller);
+  cursor: pointer;
+}
+
+.dsh-frosted-button:hover:not(:disabled) {
+  background-color: var(--interactive-hover);
+}
+
+.dsh-frosted-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
