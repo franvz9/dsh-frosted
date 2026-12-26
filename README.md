@@ -68,7 +68,7 @@ Sidebar width is managed by Obsidian itself; the plugin does not touch it.
 
 ## License
 
-[MIT](LICENSE). Upstream copyright (© 2026 svnaxis) is kept as required; additions © 2026 franvz9.
+[MIT](LICENSE). Upstream copyright (© 2026 svnaxis) is kept as required in [LICENSE.cupertino](LICENSE.cupertino); additions © 2026 franvz9.
 
 ## Packaging from source
 

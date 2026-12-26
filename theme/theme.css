@@ -1,10 +1,13 @@
 /* ==========================================================================
-   DSH_Frosted — v1.0.5
+   DSH_Frosted — v1.0.6
    署名：Franvz9 · https://github.com/franvz9/dsh-frosted
 
    许可证：MIT。本主题是 Cupertino（作者 Alexis C / svnaxis，
    https://github.com/svnaxis/obsidian-cupertino ，MIT License）的派生作品，
-   上游版权与许可声明见仓库 LICENSE；毛玻璃层等新增部分版权归 Franvz9。
+   上游版权与许可声明见仓库 LICENSE.cupertino；毛玻璃层等新增部分版权归 Franvz9。
+
+   v1.0.6 变更：
+     · 许可证文件拆分：LICENSE（本作新增部分）+ LICENSE.cupertino（上游原文）。
 
    v1.0.5 变更：
      · 开源发布：补充许可证与上游声明；配套插件 dsh-frosted 去掉写死的

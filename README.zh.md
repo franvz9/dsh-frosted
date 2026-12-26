@@ -67,7 +67,7 @@
 
 ## 许可证
 
-[MIT](LICENSE)。按要求保留上游版权（© 2026 svnaxis）；新增部分 © 2026 franvz9。
+[MIT](LICENSE)。上游版权（© 2026 svnaxis）按要求保留在 [LICENSE.cupertino](LICENSE.cupertino)；新增部分 © 2026 franvz9。
 
 ## 从源码打包
 
