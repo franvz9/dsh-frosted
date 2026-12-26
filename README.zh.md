@@ -1,13 +1,13 @@
 # dsh-frosted
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MIT%20%2B%20No%20Capture%20(MITNC--1.1)-blue.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/macOS-Obsidian%201.14%2B-lightgrey)
 
 [English](README.md)
 
 **毛玻璃 Obsidian 主题 + 配套插件。** 侧栏和功能区变成真正透出桌面的玻璃，正文是一张干净的白色圆角卡片。视觉由主题绘制，插件只负责 CSS 做不到的几个开关。
 
-> 本主题是 [**Cupertino**（作者 Alexis C）](https://github.com/svnaxis/obsidian-cupertino) 的派生作品（MIT），样式表约 93% 来自上游；毛玻璃层、正文卡片布局和插件是新增部分。见[致谢](#致谢)。
+> 本主题是 [**Cupertino**（作者 Alexis C）](https://github.com/svnaxis/obsidian-cupertino) 的派生作品（上游为 MIT），样式表约 93% 来自上游；毛玻璃层、正文卡片布局和插件是新增部分。见[致谢](#致谢)。
 
 ## 截图
 
@@ -75,7 +75,9 @@
 
 ## 许可证
 
-[MIT](LICENSE)。上游版权（© 2026 svnaxis）按要求保留在 [LICENSE.cupertino](LICENSE.cupertino)；新增部分 © 2026 franvz9。
+本仓库按 [MIT + No Capture License（MITNC-1.1）](LICENSE) 发布，source-available，非 OSI 开源。
+
+上游主题是 MIT，MIT 允许对派生作品再许可；按其要求，上游的版权与许可声明原样保留在 [LICENSE.cupertino](LICENSE.cupertino)。Cupertino 本身在其上游仓库仍以 MIT 提供。新增部分 © 2026 franvz9。
 
 ## 从源码打包
 

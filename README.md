@@ -1,13 +1,13 @@
 # dsh-frosted
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MIT%20%2B%20No%20Capture%20(MITNC--1.1)-blue.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/macOS-Obsidian%201.14%2B-lightgrey)
 
 [中文说明](README.zh.md)
 
 **A frosted-glass Obsidian theme and its companion plugin.** The sidebar and ribbon become real translucent glass that shows your desktop; the note area sits on a clean white rounded card. The look is drawn by the theme, the plugin flips the switches CSS cannot.
 
-> This is a fork of [**Cupertino** by Alexis C](https://github.com/svnaxis/obsidian-cupertino) (MIT). About 93 % of the stylesheet is upstream. The frosted-glass layer, the content-card layout and the plugin are the additions. See [Credits](#credits).
+> This is a fork of [**Cupertino** by Alexis C](https://github.com/svnaxis/obsidian-cupertino) (upstream is MIT). About 93 % of the stylesheet is upstream. The frosted-glass layer, the content-card layout and the plugin are the additions. See [Credits](#credits).
 
 
 ## Screenshots
@@ -76,7 +76,9 @@ Sidebar width is managed by Obsidian itself; the plugin does not touch it.
 
 ## License
 
-[MIT](LICENSE). Upstream copyright (© 2026 svnaxis) is kept as required in [LICENSE.cupertino](LICENSE.cupertino); additions © 2026 franvz9.
+This repository is released under the [MIT + No Capture License (MITNC-1.1)](LICENSE), a source-available license that is not OSI open source.
+
+The upstream theme is MIT, and MIT permits relicensing derivatives; its copyright and permission notice is kept verbatim in [LICENSE.cupertino](LICENSE.cupertino) as that license requires. Cupertino itself remains available under MIT from its upstream repository. Additions © 2026 franvz9.
 
 ## Packaging from source
 
