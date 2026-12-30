@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把 UI 本地化代码块与钩子注入 plugins/*/xdb-ai/main.js（幂等）。改字典后重新运行。"""
+"""把 UI 本地化代码块与钩子注入 plugins/*/main.js（幂等）。改字典后重新运行。"""
 import io, json, re, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 import i18n_dicts as D
@@ -129,7 +129,7 @@ def rep(s, a, b, n=1):
     assert s.count(a) == n, (a[:60], s.count(a)); return s.replace(a, b)
 
 pid = 'dsh-frosted'
-p = os.path.join(ROOT, 'xdb-ai', 'main.js')
+p = os.path.join(ROOT, 'main.js')
 s = io.open(p, encoding='utf-8').read()
 s = inject_block(s, pid)
 s = hook_render(s, "\n    // 界面本地化：渲染后翻译并持续监听变化\n    this.trRelease?.();\n    this.trRelease = trObserve(container);\n")

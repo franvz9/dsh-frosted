@@ -799,8 +799,12 @@ exports.default = class DshFrostedPlugin extends Plugin {
 
   mountSettings() {
     const plugin = this;
-    this.api.setSettingsView(
-      class {
+    // Components 新版 API：setSettingsView 已移除，改为注册到设置面板（外部插件分组）。
+    // 返回的释放函数由框架在插件卸载时自动调用；这里保存只为重复挂载时先释放旧的。
+    this.settingsRelease?.();
+    this.settingsRelease = this.api.settingsPanel.registerItem({
+      groupId: 'external-plugins',
+      renderer: class {
         async mount(container) {
           this.container = container;
           // 打开设置前重新校验头像文件是否存在（可能被外部删除或同步改动），
@@ -820,8 +824,8 @@ exports.default = class DshFrostedPlugin extends Plugin {
             this.container = undefined;
           }
         }
-      }
-    );
+      },
+    });;
   }
 
   renderSettings(container) {

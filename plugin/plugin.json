@@ -1,7 +1,7 @@
 {
   "id": "dsh-frosted",
   "name": "dsh-frosted",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "DSH_Frosted 主题的配套插件：窗口 vibrancy（透出桌面）、原生材质跟随主题、左侧栏顶部品牌横幅（头像 + 名字）、毛玻璃总开关。玻璃视觉由主题绘制。",
   "authors": [
     {

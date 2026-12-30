@@ -11,7 +11,7 @@ stage="$(mktemp -d)"
 mkdir -p "$stage/DSH_Frosted" "$stage/dsh-frosted"
 cp "$ROOT/theme/theme.css" "$ROOT/theme/manifest.json" "$stage/DSH_Frosted/"
 cp "$ROOT/plugin/plugin.json" "$stage/dsh-frosted/"
-cp -R "$ROOT/plugin/xdb-ai" "$stage/dsh-frosted/"
+cp "$ROOT/plugin/main.js" "$ROOT/plugin/styles.css" "$stage/dsh-frosted/"
 for n in DSH_Frosted dsh-frosted; do cp "$ROOT/LICENSE" "$ROOT/LICENSE.cupertino" "$stage/$n/"; done
 (cd "$stage" && zip -qr "$OUT/DSH_Frosted-v$TV.zip" DSH_Frosted && zip -qr "$OUT/dsh-frosted-v$PV.zip" dsh-frosted)
 rm -rf "$stage"
